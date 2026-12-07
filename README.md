@@ -1,6 +1,6 @@
 # Hi, I'm Tomasz 👋
 
-Developer based in Warsaw, Poland, with five years of experience, mostly on the frontend: React, Next.js and TypeScript. Along the way I've also built a fair share of backends with Node.js, Next.js, Firebase, AWS Lambda and Strapi, and I'm now moving toward full-stack work.
+Developer based in Warsaw, Poland, with five years of experience, mostly on the frontend: React, Next.js and TypeScript. In commercial projects I've also shipped several features end to end, from the backend to the UI, with Node.js, Next.js, Firebase, AWS Lambda and Strapi. I'm now moving toward full-stack work.
 
 ## Projects
 
