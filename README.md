@@ -16,8 +16,8 @@ Full-stack developer based in Warsaw, Poland. I spent five years building fronte
 | --- | --- | --- |
 | [prawo-jazdy](https://github.com/ttrebicki/prawo-jazdy) | Offline study app for the Polish driving-licence theory exam | React, Vite, PWA, Vitest |
 | [simple-ecommerce](https://github.com/ttrebicki/simple-ecommerce) | Online shop with product search and Stripe checkout | Next.js, Stripe |
-| [drum-machine-sequencer](https://github.com/ttrebicki/drum-machine-sequencer) | Drum machine with a step sequencer ([live](https://ttrebicki.github.io/drum-machine-sequencer/)) | React, Redux, Web Audio API |
-| [game-of-life](https://github.com/ttrebicki/game-of-life) | Conway's Game of Life | React, TypeScript |
+| [drum-machine-sequencer](https://github.com/ttrebicki/drum-machine-sequencer) | Drum machine with 12 sample pads and a 16-step sequencer ([live](https://ttrebicki.github.io/drum-machine-sequencer/)) | React, Redux Toolkit, TypeScript |
+| [game-of-life](https://github.com/ttrebicki/game-of-life) | Generative canvas animation | React, TypeScript, Canvas API |
 
 ## Learning backend in public
 
