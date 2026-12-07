@@ -1,6 +1,6 @@
 # Hi, I'm Tomasz 👋
 
-Full-stack developer based in Warsaw, Poland. I spent five years building frontends in React, Next.js and TypeScript, and I now work across the whole stack with Node.js.
+Developer based in Warsaw, Poland, with five years of experience, mostly on the frontend: React, Next.js and TypeScript. Along the way I've also built a fair share of backends with Node.js, Next.js, Firebase, AWS Lambda and Strapi, and I'm now moving toward full-stack work.
 
 ## Projects
 
